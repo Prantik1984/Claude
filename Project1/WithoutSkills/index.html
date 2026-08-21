@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="taskTracker">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Task Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="vendor/angular.min.js"></script>
+  <script src="vendor/angular-route.min.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>Personal Task Tracker</h1>
+    </header>
+
+    <!-- Views are injected here by ngRoute -->
+    <div ng-view class="view"></div>
+  </div>
+
+  <!-- ================= HOME VIEW ================= -->
+  <script type="text/ng-template" id="home.html">
+    <div class="home">
+      <p class="subtitle">What would you like to do?</p>
+      <div class="button-row">
+        <a href="#!/add" class="btn btn-primary">Add new Task</a>
+        <a href="#!/view" class="btn btn-secondary">View Tasks</a>
+      </div>
+    </div>
+  </script>
+
+  <!-- ================= ADD TASK VIEW ================= -->
+  <script type="text/ng-template" id="add.html">
+    <div class="form-wrapper" ng-controller="AddTaskController">
+      <h2>Add New Task</h2>
+      <form name="taskForm" ng-submit="submit()" novalidate>
+        <div class="form-group">
+          <label for="taskName">Task Name</label>
+          <input type="text" id="taskName" ng-model="task.name" placeholder="Enter task name" />
+        </div>
+
+        <div class="form-group">
+          <label for="taskDesc">Task Description</label>
+          <textarea id="taskDesc" ng-model="task.description" rows="4"
+                    placeholder="Enter task description"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <a href="#!/" class="btn btn-secondary">Back</a>
+          <button type="submit" class="btn btn-primary" ng-disabled="!isValid()">Submit</button>
+        </div>
+
+        <p class="message success" ng-if="successMsg">{{ successMsg }}</p>
+        <p class="message error" ng-if="errorMsg">{{ errorMsg }}</p>
+      </form>
+    </div>
+  </script>
+
+  <!-- ================= VIEW TASKS VIEW ================= -->
+  <script type="text/ng-template" id="view.html">
+    <div class="table-wrapper" ng-controller="ViewTasksController">
+      <div class="table-header">
+        <h2>View Tasks</h2>
+        <a href="#!/" class="btn btn-secondary">Back</a>
+      </div>
+
+      <table class="task-table">
+        <thead>
+          <tr>
+            <th>Task Name</th>
+            <th>
+              <div class="th-status">
+                <span>Status</span>
+                <!-- Excel-like filter dropdown -->
+                <select ng-model="statusFilter" class="filter-select"
+                        title="Filter by status">
+                  <option value="">All</option>
+                  <option value="Not Started">Not Started</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Done">Done</option>
+                </select>
+              </div>
+            </th>
+            <th class="action-col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr ng-repeat="task in tasks | filter:matchesFilter as visibleTasks">
+            <td>{{ task.name }}</td>
+            <td>
+              <select ng-model="task.status"
+                      class="status-select status-{{ task.status | statusClass }}">
+                <option value="Not Started">Not Started</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Done">Done</option>
+              </select>
+            </td>
+            <td class="action-col">
+              <!-- Only visible once the status has been changed from its saved value -->
+              <button type="button" class="btn btn-primary btn-sm"
+                      ng-if="isDirty(task)"
+                      ng-click="updateStatus(task)">Update</button>
+            </td>
+          </tr>
+          <tr ng-if="visibleTasks.length === 0">
+            <td colspan="3" class="empty-row">No tasks to display.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </script>
+</body>
+</html>
