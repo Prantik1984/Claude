@@ -1,0 +1,161 @@
+# Context
+
+I have the Playwright plugin installed.
+
+I'm building a new CI/CD product called **BuildNinja**. Before launch, I want to understand how leading CI/CD products position themselves online, what capabilities they emphasize, and where there may be opportunities for BuildNinja to differentiate.
+
+# Competitors
+
+1. **TeamCity** — https://www.jetbrains.com/teamcity/
+2. **Jenkins** — https://www.jenkins.io/
+
+# Task
+
+Using the Playwright browser, research each competitor **one at a time**.
+
+For each competitor:
+
+1. Navigate to the homepage.
+2. Wait until the page has fully loaded.
+3. Take a **full-page screenshot**.
+4. Save the screenshot with a clear filename:
+
+   * `teamcity-homepage.png`
+   * `jenkins-homepage.png`
+5. Analyze the homepage and, when necessary, follow relevant links from the homepage such as:
+
+   * Features
+   * Product
+   * Integrations / Plugins
+   * Pricing
+   * Documentation / Getting Started
+
+Do not browse unrelated pages.
+
+# Information to Capture
+
+For each competitor, identify:
+
+### Product positioning
+
+* Main headline / value proposition
+* Target customer or user
+* Primary problem the product claims to solve
+* Key differentiators emphasized on the website
+
+### Features
+
+List the major CI/CD capabilities explicitly mentioned on the site, such as:
+
+* Pipeline creation
+* Build automation
+* Testing
+* Deployment
+* Parallel builds
+* Agents / runners
+* Containers / Kubernetes
+* Cloud support
+* Self-hosting
+* Integrations / plugins
+* Security
+* Observability / build insights
+* Configuration-as-code
+* Developer experience
+
+Only state that a feature exists when you find supporting evidence on the website.
+
+### Product experience
+
+Assess:
+
+* Ease of getting started
+* How modern/simple the product appears
+* How much configuration seems required
+* Whether the product appears targeted at individuals, startups, enterprises, or multiple segments
+
+### Marketing strategy
+
+Identify:
+
+* Benefits they emphasize most
+* Trust signals such as customer logos, statistics, testimonials, community size, or adoption claims
+* Calls to action
+* Whether their messaging focuses more on features, developer experience, enterprise capabilities, flexibility, or something else
+
+# Competitive Analysis
+
+After researching both competitors, create a comparison covering:
+
+## 1. TeamCity
+
+* What it does well
+* What its website/product positioning does poorly or leaves unclear
+* Major strengths
+* Potential weaknesses or gaps
+
+## 2. Jenkins
+
+* What it does well
+* What its website/product positioning does poorly or leaves unclear
+* Major strengths
+* Potential weaknesses or gaps
+
+## 3. Common Patterns
+
+Identify patterns shared by both competitors:
+
+* Common features
+* Common messaging
+* Common target users
+* Common CI/CD expectations that appear to be table stakes
+
+## 4. Differences
+
+Explain the biggest differences between TeamCity and Jenkins in:
+
+* Positioning
+* User experience
+* Extensibility
+* Hosting/deployment model
+* Enterprise focus
+* Ease of adoption
+
+## 5. Opportunities for BuildNinja
+
+Based only on the evidence collected, identify **5–10 potential opportunities for BuildNinja to stand out**.
+
+Separate these into:
+
+* Product opportunities
+* Developer experience opportunities
+* Marketing/positioning opportunities
+
+For every opportunity, explain:
+
+1. What competitors currently do
+2. What appears underserved or confusing
+3. How BuildNinja could differentiate
+
+Do not invent competitor shortcomings merely to make BuildNinja look better. If there is insufficient evidence for a gap, say so.
+
+# Output
+
+Create a Markdown file called:
+
+`buildninja-competitive-analysis.md`
+
+Use this structure:
+
+1. Executive Summary
+2. TeamCity Analysis
+3. Jenkins Analysis
+4. Feature Comparison Table
+5. Positioning Comparison
+6. Common CI/CD Patterns
+7. Competitive Gaps
+8. BuildNinja Differentiation Opportunities
+9. Sources / Pages Visited
+
+Include the screenshots in the same research output directory.
+
+For important conclusions, mention the page or URL where the evidence was found so I can verify it later.

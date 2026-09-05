@@ -1,0 +1,282 @@
+# Task: Create a Competitive Marketing Action Plan for BuildNinja
+
+## Context
+
+I just completed a competitive analysis of **TeamCity** and **Jenkins** using Playwright. I have screenshots, notes, and findings from their websites available in the current project/workspace.
+
+I also have the **Anthropic marketing plugin** installed.
+
+I am building **BuildNinja**, a CI/CD platform designed primarily for smaller software teams that need a capable CI/CD solution but do not have the budget or operational resources for a large enterprise platform.
+
+Use the competitive research, screenshots, and findings already available in the workspace as primary inputs. Do not invent competitor observations when evidence is available from the research.
+
+## Business Information
+
+* **Product:** BuildNinja
+* **Category:** CI/CD platform
+* **Target audience:** Small engineering teams, startups, and growing development teams that cannot justify the cost or complexity of large enterprise CI/CD solutions
+* **Budget:** Medium
+* **Primary competitors:** TeamCity and Jenkins
+
+## Objective
+
+Create a **complete, practical, and differentiated marketing action plan for BuildNinja** based on the competitive research.
+
+The recommendations should be specific enough that a small marketing/product team could begin implementing them immediately.
+
+Avoid generic SaaS marketing advice. Tie recommendations directly to:
+
+* Gaps identified in TeamCity and Jenkins
+* Strengths BuildNinja could realistically own
+* The needs of smaller engineering teams
+* Cost sensitivity
+* Ease of setup and maintenance
+* Developer experience
+* CI/CD adoption friction
+
+## Required Analysis
+
+### 1. Brand Positioning
+
+Define how BuildNinja should position itself differently from TeamCity and Jenkins.
+
+Include:
+
+* Core positioning statement
+* Unique market angle
+* Primary value proposition
+* Key differentiators
+* Ideal customer profile
+* Problems BuildNinja should become known for solving
+* 3–5 messaging pillars
+* Suggested homepage headline
+* Suggested homepage subheadline
+* A short elevator pitch
+* A simple competitive positioning statement such as:
+
+> “Unlike TeamCity and Jenkins, BuildNinja…”
+
+Be clear about what BuildNinja should **not** try to compete on.
+
+---
+
+### 2. Competitive Website Analysis
+
+Analyze the TeamCity and Jenkins websites using the screenshots and findings from the competitive research.
+
+For each competitor, cover:
+
+* Main messaging
+* Target audience
+* Value propositions
+* Calls to action
+* Pricing or cost positioning
+* Developer-focused messaging
+* Trust signals
+* Product education
+* Strengths of the website
+* Weaknesses or missed opportunities
+* Lessons BuildNinja should adopt
+* Areas BuildNinja should deliberately differentiate from
+
+Where relevant, reference specific screenshots or findings.
+
+---
+
+### 3. Landing Page Recommendations
+
+Based on what TeamCity and Jenkins do well—and what they fail to communicate—recommend **7 specific improvements or elements for the BuildNinja website**.
+
+For each recommendation include:
+
+* What to implement
+* Why it matters
+* Which competitor weakness or market gap it addresses
+* Example copy or messaging where useful
+* Priority: High / Medium / Low
+
+Focus on actionable ideas rather than broad statements like “improve the homepage.”
+
+Examples of the expected level of specificity:
+
+* Hero messaging
+* Pricing communication
+* Interactive product demos
+* Migration messaging
+* Developer onboarding
+* Social proof
+* Feature comparison
+* CI/CD templates
+* Time-to-first-build messaging
+
+---
+
+### 4. Customer Acquisition
+
+Propose **5 creative customer acquisition strategies that TeamCity and Jenkins are not visibly emphasizing in their current marketing**.
+
+The ideas should be realistic for a company with a **medium marketing budget**.
+
+For each acquisition strategy include:
+
+* The concept
+* Target customer
+* Why it could work
+* How BuildNinja would execute it
+* Distribution channel
+* Estimated effort: Low / Medium / High
+* Estimated cost: Low / Medium / High
+* Expected impact
+* First experiment to run
+
+Prioritize strategies that appeal to:
+
+* Startups
+* Small engineering teams
+* Indie SaaS companies
+* Agencies
+* Teams currently using GitHub Actions, Jenkins, or other CI/CD tools but experiencing cost or maintenance problems
+
+Avoid generic suggestions such as “run Google Ads” unless there is a distinctive campaign concept behind them.
+
+---
+
+### 5. Quick Wins
+
+Recommend **3 actions BuildNinja can implement immediately** that could improve awareness, conversion, or customer acquisition.
+
+Each quick win should:
+
+* Be achievable relatively quickly
+* Require limited engineering or marketing effort
+* Have a clear expected outcome
+* Include a concrete first step
+
+---
+
+### 6. Strategic Marketing Roadmap
+
+Turn the recommendations into a simple execution roadmap.
+
+Organize it into:
+
+#### First 30 Days
+
+What should BuildNinja implement immediately?
+
+#### Days 31–60
+
+What should be tested or expanded?
+
+#### Days 61–90
+
+What should be scaled based on early results?
+
+For each major action include:
+
+* Owner or function responsible
+* Effort level
+* Expected impact
+* Primary KPI
+
+---
+
+### 7. Recommended Marketing Metrics
+
+Define the key metrics BuildNinja should track.
+
+Include relevant metrics such as:
+
+* Website visitor → signup conversion
+* Signup → first successful pipeline
+* Time to first successful build
+* Free → paid conversion
+* Customer acquisition cost
+* Developer activation rate
+* Trial completion
+* Migration conversion
+* Organic search traffic
+* Content-to-signup conversion
+
+Explain which metrics should be considered the most important during BuildNinja's early growth stage.
+
+## Output Requirements
+
+Create the final deliverable as a **complete standalone HTML page**.
+
+The HTML should:
+
+* Be polished and professional
+* Be easy to scan
+* Work when opened locally in a browser
+* Use semantic HTML
+* Include embedded CSS
+* Require no external framework
+* Be responsive
+* Use clear typography and spacing
+* Include tables, cards, highlighted recommendations, and priority indicators where helpful
+
+Structure the page approximately as:
+
+1. Executive Summary
+2. Competitive Landscape
+3. Brand Positioning
+4. TeamCity Analysis
+5. Jenkins Analysis
+6. Competitor Screenshot Gallery
+7. Landing Page Recommendations
+8. Customer Acquisition Strategies
+9. Quick Wins
+10. 30/60/90-Day Marketing Roadmap
+11. Marketing Metrics
+12. Final Recommended Strategy
+
+## Competitor Screenshots
+
+Add a section titled:
+
+**Competitor Website Screenshots & Analysis**
+
+Use the TeamCity and Jenkins screenshots available in the project.
+
+For each screenshot:
+
+* Display the image
+* Identify the competitor
+* Add a short caption
+* Explain what the screenshot demonstrates
+* Identify what BuildNinja should learn from it
+* Identify any opportunity for BuildNinja to differentiate
+
+Use relative image paths so the HTML can be saved and viewed locally with the screenshots.
+
+If necessary, inspect the workspace to locate the screenshots before generating the page.
+
+## Quality Bar
+
+The final plan should feel like work produced by a strong SaaS product marketing strategist who understands:
+
+* Developer tools
+* CI/CD
+* Small-team economics
+* Product-led growth
+* Developer acquisition
+* Competitive positioning
+
+Be opinionated.
+
+Do not simply summarize TeamCity and Jenkins. Turn the competitive insights into clear decisions about **what BuildNinja should say, build, test, and prioritize**.
+
+Where the research does not provide enough evidence for a claim, explicitly label it as a hypothesis rather than presenting it as fact.
+
+## Final Deliverable
+
+Create the HTML file in the project as:
+
+`buildninja-marketing-action-plan.html`
+
+After generating it, briefly summarize:
+
+* The recommended positioning
+* The three highest-priority marketing actions
+* Where the HTML file was saved
